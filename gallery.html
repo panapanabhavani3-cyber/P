@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery — Royal Studio | Wedding, Pre-Wedding, Fashion & More</title>
+  <meta name="description" content="Browse Royal Studio's stunning portfolio gallery — wedding, pre-wedding, baby, fashion, event, and product photography with masonry layout and lightbox viewer." />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar-royal scrolled" id="mainNavbar">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between w-100">
+      <a href="index.html" class="navbar-brand-royal">
+        <div class="brand-logo-icon"><i class="fas fa-camera"></i></div>
+        <div><div class="brand-text-main">Royal Studio</div><div class="brand-text-sub">Photography & Cinematics</div></div>
+      </a>
+      <ul class="d-none d-lg-flex align-items-center gap-1 mb-0">
+        <li><a href="index.html" class="nav-link-royal">Home</a></li>
+        <li><a href="about.html" class="nav-link-royal">About</a></li>
+        <li><a href="services.html" class="nav-link-royal">Services</a></li>
+        <li><a href="gallery.html" class="nav-link-royal active">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link-royal">Contact</a></li>
+        <li class="ms-2"><a href="#" class="nav-link-royal nav-cta" data-bs-toggle="modal" data-bs-target="#appointmentModal"><i class="fas fa-calendar-check me-1"></i> Book Now</a></li>
+      </ul>
+      <button class="navbar-toggler-royal d-lg-none" data-bs-toggle="collapse" data-bs-target="#mobileNav"><i class="fas fa-bars"></i></button>
+    </div>
+    <div class="collapse" id="mobileNav">
+      <ul class="py-3 d-flex flex-column gap-1">
+        <li><a href="index.html" class="nav-link-royal">Home</a></li>
+        <li><a href="about.html" class="nav-link-royal">About</a></li>
+        <li><a href="services.html" class="nav-link-royal">Services</a></li>
+        <li><a href="gallery.html" class="nav-link-royal active">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link-royal">Contact</a></li>
+        <li class="mt-2"><a href="#" class="nav-link-royal nav-cta d-inline-block" data-bs-toggle="modal" data-bs-target="#appointmentModal"><i class="fas fa-calendar-check me-1"></i> Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE BANNER -->
+<div class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1920&q=85')" data-parallax="true">
+  <div class="container">
+    <div class="page-banner-content">
+      <span class="page-banner-subtitle">Our Portfolio</span>
+      <h1 class="page-banner-title">Photo <span style="color:var(--gold)">Gallery</span></h1>
+      <div class="breadcrumb-royal">
+        <a href="index.html">Home</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Gallery</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery-section section-pad">
+  <div class="container-fluid px-4">
+
+    <!-- Header -->
+    <div class="text-center mb-5">
+      <span class="section-subtitle" data-aos="fade-up">Visual Stories</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Moments <span>Captured Forever</span></h2>
+      <div class="divider-gold" data-aos="fade-up" data-aos-delay="150"></div>
+      <p class="section-desc" data-aos="fade-up" data-aos-delay="200">Browse through our carefully curated portfolio of over 50,000 photographs across all photography genres</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filter" data-aos="fade-up" data-aos-delay="250">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="wedding">Wedding</button>
+      <button class="filter-btn" data-filter="prewedding">Pre-Wedding</button>
+      <button class="filter-btn" data-filter="baby">Baby Shoot</button>
+      <button class="filter-btn" data-filter="fashion">Fashion</button>
+      <button class="filter-btn" data-filter="events">Events</button>
+      <button class="filter-btn" data-filter="product">Product</button>
+    </div>
+
+    <!-- Masonry Gallery -->
+    <div class="gallery-grid" data-aos="fade-up" data-aos-delay="300">
+
+      <!-- Wedding -->
+      <div class="gallery-item" data-category="wedding" data-title="A Timeless Bond" data-aos="zoom-in">
+        <img src="https://media.istockphoto.com/id/2168707868/photo/indian-couple-holding-hand-close-up-in-wedding-ceremony.jpg?s=612x612&w=0&k=20&c=ZIz18bUyWZaJwmiKs9CbxPhanXR7rbvsEpIrECNMvKo=" alt="Indian Wedding Photography" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Wedding</span>
+          <div class="gallery-item-title">A Timeless Bond</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="prewedding" data-title="Love in Bloom" data-aos="zoom-in">
+        <img src="https://weddingdiariesbyomp.com/wp-content/uploads/Prewedding-Shoot-in-Goa-1-1.webp" alt="Pre-Wedding Couple" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Pre-Wedding</span>
+          <div class="gallery-item-title">Love in Bloom</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="baby" data-title="Bundle of Joy" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=600&q=80" alt="Baby Photography" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Baby Shoot</span>
+          <div class="gallery-item-title">Bundle of Joy</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="fashion" data-title="Haute Couture" data-aos="zoom-in">
+        <img src="https://i.pinimg.com/736x/1d/ce/d1/1dced1426631a6444e439e0646f6925c.jpg" alt="Fashion Photography" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Fashion</span>
+          <div class="gallery-item-title">Haute Couture</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="wedding" data-title="Sacred Rituals" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Wedding Rituals" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Wedding</span>
+          <div class="gallery-item-title">Sacred Rituals</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="events" data-title="Grand Celebration" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Event Photography" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Events</span>
+          <div class="gallery-item-title">Grand Celebration</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="prewedding" data-title="Golden Hour" data-aos="zoom-in">
+        <img src="https://www.mandgweddingphotography.co.uk/wp-content/uploads/2020/01/Wedding-Photographer-Yorkshire-00152-1024x683.jpg" alt="Pre-Wedding Sunset" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Pre-Wedding</span>
+          <div class="gallery-item-title">Golden Hour</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="product" data-title="Luxury Timepiece" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Product Photography" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Product</span>
+          <div class="gallery-item-title">Luxury Timepiece</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="baby" data-title="Tiny Hands" data-aos="zoom-in">
+        <img src="https://thumbs.dreamstime.com/b/tiny-hand-newborn-baby-27819450.jpg" alt="Baby Hands Photography" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Baby Shoot</span>
+          <div class="gallery-item-title">Tiny Hands</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="fashion" data-title="Bold & Beautiful" data-aos="zoom-in">
+        <img src="https://static.toiimg.com/thumb/117839318/117839318.jpg?height=746&width=420&resizemode=76&imgsize=67244" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Fashion</span>
+          <div class="gallery-item-title">Bold & Beautiful</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="wedding" data-title="Forever Starts Now" data-aos="zoom-in">
+        <img src="https://ik.imagekit.io/qpid/qpidindia_in/_ANI9613_LLiYNjjli.jpg?tr=w-900" alt="Wedding Rings" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Wedding</span>
+          <div class="gallery-item-title">Forever Starts Now</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="events" data-title="Night of Stars" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600&q=80" alt="Gala Event" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Events</span>
+          <div class="gallery-item-title">Night of Stars</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="prewedding" data-title="Partners in Time" data-aos="zoom-in">
+        <img src="https://i.pinimg.com/736x/c6/9f/8c/c69f8c6109a5110a0dd72f37944f67cc.jpg" alt="Couple Portrait" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Pre-Wedding</span>
+          <div class="gallery-item-title">Partners in Time</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="fashion" data-title="Power Pose" data-aos="zoom-in">
+        <img src="https://images.squarespace-cdn.com/content/v1/6204821bfe06b76898b431c5/1710460498777-HGB24QH0CV026HT1I9UI/image-asset.jpeg" alt="Fashion Editorial" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Fashion</span>
+          <div class="gallery-item-title">Power Pose</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="product" data-title="Fragrance Story" data-aos="zoom-in">
+        <img src="https://www.indicinspirations.com/cdn/shop/products/goa-fragrance-fragrances-356668.jpg?v=1661506725&width=899" alt="Perfume Product Shot" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Product</span>
+          <div class="gallery-item-title">Fragrance Story</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="wedding" data-title="Bridal Elegance" data-aos="zoom-in">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd5VQmkKubkB7hJxkVSF8sM45ANlABKvIuWigLS5UGGdgVCd1Sw7Ijgnmj&s=10" alt="Bridal Portrait" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Wedding</span>
+          <div class="gallery-item-title">Bridal Elegance</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="baby" data-title="Sweet Dreams" data-aos="zoom-in">
+        <img src="https://thumbs.dreamstime.com/b/sweet-dreams-bedtime-good-night-concept-sleepy-little-baby-newborn-girl-yawning-clouds-moon-stars-background-124768461.jpg" alt="Newborn Baby" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Baby Shoot</span>
+          <div class="gallery-item-title">Sweet Dreams</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="events" data-title="Unity Moment" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=600&q=80" alt="Corporate Event" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Events</span>
+          <div class="gallery-item-title">Unity Moment</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-category="events" data-title="Unity Moment" data-aos="zoom-in">
+        <img src="https://4.imimg.com/data4/XI/HY/MY-34049163/wedding-events.jpg" alt="Corporate Event" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-zoom"><i class="fas fa-search-plus"></i></div>
+          <span class="gallery-item-cat">Events</span>
+          <div class="gallery-item-title">Unity Moment</div>
+        </div>
+      </div>
+
+    </div><!-- /gallery-grid -->
+
+    <div class="text-center mt-5" data-aos="fade-up">
+      <a href="#" class="btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+        <i class="fas fa-camera"></i> Book Your Session Today
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox-overlay" id="lightbox">
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+  <div class="lightbox-container">
+    <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+  </div>
+  <div class="lightbox-info">
+    <div class="lightbox-title" id="lightboxTitle"></div>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-md-3 col-6"><div class="stat-item"><span class="stat-number" data-count="10000" data-suffix="+">0</span><span class="stat-label">Happy Clients</span><div class="stat-divider"></div></div></div>
+      <div class="col-md-3 col-6"><div class="stat-item"><span class="stat-number" data-count="15" data-suffix="+">0</span><span class="stat-label">Years Experience</span><div class="stat-divider"></div></div></div>
+      <div class="col-md-3 col-6"><div class="stat-item"><span class="stat-number" data-count="25" data-suffix="+">0</span><span class="stat-label">Awards Won</span><div class="stat-divider"></div></div></div>
+      <div class="col-md-3 col-6"><div class="stat-item"><span class="stat-number" data-count="50000" data-suffix="+">0</span><span class="stat-label">Photos Delivered</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="d-flex align-items-center gap-3 mb-3"><div class="brand-logo-icon"><i class="fas fa-camera"></i></div><div><div class="footer-brand-text">Royal Studio</div><div style="font-size:0.6rem; letter-spacing:4px; color:var(--gold); text-transform:uppercase;">Photography & Cinematics</div></div></div>
+        <p class="footer-desc">India's premier photography studio crafting extraordinary visual stories since 2009.</p>
+        <div class="footer-social">
+
+    <a href="https://www.instagram.com/yourusername" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/yourpage" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@yourchannel" target="_blank">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+    <a href="https://wa.me/919876543210" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://in.pinterest.com/" target="_blank">
+        <i class="fab fa-pinterest-p"></i>
+    </a>
+
+</div>
+
+      </div>
+      <div class="col-lg-2 col-md-6"><div class="footer-heading">Quick Links</div><ul class="footer-links"><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li><li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div>
+      <div class="col-lg-3 col-md-6"><div class="footer-heading">Gallery Categories</div><ul class="footer-links"><li><a href="#"><i class="fas fa-chevron-right"></i> Wedding Photography</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Pre-Wedding Shoot</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Baby Shoot</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Fashion Shoots</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Product Photography</a></li></ul></div>
+      <div class="col-lg-3 col-md-6"><div class="footer-heading">Contact Us</div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="footer-contact-text"><span class="footer-contact-label">Address</span>42, Royal Chambers, Bandra West, Mumbai</div></div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div><div class="footer-contact-text"><span class="footer-contact-label">Phone</span>+91 98200 12345</div></div></div>
+    </div>
+    <div class="footer-bottom"><div class="row align-items-center"><div class="col-md-6"><p class="footer-bottom-text mb-0">© 2024 Royal Studio. All Rights Reserved.</p></div><div class="col-md-6"><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Sitemap</a></div></div></div></div>
+  </div>
+</footer>
+
+<!-- APPOINTMENT MODAL -->
+<div class="modal fade appointment-modal" id="appointmentModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header d-flex align-items-center justify-content-between">
+        <div><div style="font-size:0.65rem; letter-spacing:3px; color:rgba(255,255,255,0.6); text-transform:uppercase; margin-bottom:4px;">Royal Studio</div><h5 class="modal-title"><i class="fas fa-calendar-check me-2" style="color:var(--gold)"></i>Book Your Session</h5></div>
+        <button type="button" class="modal-close-btn" data-bs-dismiss="modal"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="success-message" id="apptSuccess"><div class="success-icon"><i class="fas fa-check"></i></div><h4 style="font-family:var(--font-heading); color:var(--white); margin-bottom:10px;">Booking Confirmed!</h4><p style="color:var(--gray-light);">Our team will contact you within 24 hours.</p></div>
+        <div id="apptFormBody"><form id="appointmentForm" novalidate><div class="row g-3"><div class="col-md-6"><div class="form-group-royal"><label class="form-label-royal" for="apptName">Full Name *</label><input type="text" id="apptName" class="form-control-royal" placeholder="Your full name" required /></div></div><div class="col-md-6"><div class="form-group-royal"><label class="form-label-royal" for="apptPhone">Mobile *</label><input type="tel" id="apptPhone" class="form-control-royal" placeholder="+91 XXXXX XXXXX" required /></div></div><div class="col-md-6"><div class="form-group-royal"><label class="form-label-royal" for="apptEmail">Email *</label><input type="email" id="apptEmail" class="form-control-royal" placeholder="you@example.com" required /></div></div><div class="col-md-6"><div class="form-group-royal"><label class="form-label-royal" for="apptDate">Event Date *</label><input type="date" id="apptDate" class="form-control-royal" required /></div></div><div class="col-12"><div class="form-group-royal"><label class="form-label-royal" for="apptType">Event Type *</label><select id="apptType" class="form-control-royal" required><option value="" disabled selected>Select Event Type</option><option>Wedding Photography</option><option>Pre-Wedding Shoot</option><option>Baby Photography</option><option>Fashion Shoot</option><option>Corporate Event</option><option>Other</option></select></div></div><div class="col-12"><div class="form-group-royal"><label class="form-label-royal" for="apptMessage">Notes</label><textarea id="apptMessage" class="form-control-royal" rows="3" placeholder="Any special requirements..."></textarea></div></div><div class="col-12"><button type="submit" class="btn-gold w-100 justify-content-center" style="clip-path:none; border-radius:10px; padding:16px;"><i class="fas fa-paper-plane"></i> Confirm Booking</button></div></div></form></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a href="https://wa.me/919820012345" class="whatsapp-float" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

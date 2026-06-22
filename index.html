@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Studio — Professional Photography & Videography | Mumbai</title>
+  <meta name="description" content="Royal Studio is India's premier photography studio offering wedding, pre-wedding, maternity, fashion and event photography with cinematic videography services." />
+  <meta name="keywords" content="wedding photography, pre-wedding shoot, baby photography, fashion photography, photography studio Mumbai, Royal Studio" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+<nav class="navbar-royal" id="mainNavbar">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between w-100">
+
+      <!-- Brand -->
+      <a href="index.html" class="navbar-brand-royal">
+        <div class="brand-logo-icon">
+          <i class="fas fa-camera"></i>
+        </div>
+        <div>
+          <div class="brand-text-main">Royal Studio</div>
+          <div class="brand-text-sub">Photography & Cinematics</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="d-none d-lg-flex align-items-center gap-1 mb-0">
+        <li><a href="index.html" class="nav-link-royal active">Home</a></li>
+        <li><a href="about.html" class="nav-link-royal">About</a></li>
+        <li><a href="services.html" class="nav-link-royal">Services</a></li>
+        <li><a href="gallery.html" class="nav-link-royal">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link-royal">Contact</a></li>
+        <li class="ms-2">
+          <a href="#" class="nav-link-royal nav-cta" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+            <i class="fas fa-calendar-check me-1"></i> Book Now
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler-royal d-lg-none" id="mobileToggle" data-bs-toggle="collapse" data-bs-target="#mobileNav">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="collapse" id="mobileNav">
+      <ul class="py-3 d-flex flex-column gap-1">
+        <li><a href="index.html" class="nav-link-royal active">Home</a></li>
+        <li><a href="about.html" class="nav-link-royal">About</a></li>
+        <li><a href="services.html" class="nav-link-royal">Services</a></li>
+        <li><a href="gallery.html" class="nav-link-royal">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link-royal">Contact</a></li>
+        <li class="mt-2">
+          <a href="#" class="nav-link-royal nav-cta d-inline-block" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+            <i class="fas fa-calendar-check me-1"></i> Book Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO SECTION — Full-Screen Carousel
+════════════════════════════════════════════ -->
+<section class="hero-section" id="home">
+  <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-inner">
+
+      <!-- Slide 1: Wedding -->
+      <div class="carousel-item active">
+        <div class="hero-slide" style="background-image: url('https://weddingsutra.com/images/wedding-images/celeb_wed/celeb_wed/rashmika-vijay/rashmika-vijay-img1nw.jpg')">
+          <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-star me-2"></i>Award Winning Studio</span>
+            <h1 class="hero-title">WelcomeTo<span class="gold-accent">PhotoStudio</span></h1>
+            <p class="hero-subtitle">Every picture tells a story.Let us frame your beautiful moments with passion and style</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+                <i class="fas fa-calendar-check"></i> Book Appointment
+              </a>
+              <a href="gallery.html" class="btn-outline-gold">
+                <i class="fas fa-images"></i> View Gallery
+              </a>
+            </div>
+          </div>
+          <div class="hero-slide-label">
+            <span class="slide-category">Photography</span>
+            <div class="slide-name">Wedding Bliss</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Pre-Wedding -->
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image: url('https://clickitstudio.com/wp-content/uploads/2021/06/beautifulpreweddingphotosessionattownmumbai2.jpg')">
+          <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-heart me-2"></i>10,000+ Happy Couples</span>
+            <h1 class="hero-title">Love Story, <span class="gold-accent">Immortalized</span></h1>
+            <p class="hero-subtitle">Breathtaking pre-wedding shoots crafted with passion, creativity, and cinematic vision</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+                <i class="fas fa-calendar-check"></i> Book Appointment
+              </a>
+              <a href="gallery.html" class="btn-outline-gold">
+                <i class="fas fa-images"></i> View Gallery
+              </a>
+            </div>
+          </div>
+          <div class="hero-slide-label">
+            <span class="slide-category">Romance</span>
+            <div class="slide-name">Pre-Wedding Shoot</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Baby -->
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image: url('https://meghnarathorephotography.com/wp-content/uploads/2023/03/meghna-rathore-photography-gurgaon-best-baby-photographer-3-month-4-month-baby-photoshoot.jpg')">
+          <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-baby me-2"></i>Precious Little Moments</span>
+            <h1 class="hero-title"><span class="gold-accent">Timeless</span> Memories</h1>
+            <p class="hero-subtitle">Capture your little one's most precious moments with our expert baby & maternity photographers</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+                <i class="fas fa-calendar-check"></i> Book Appointment
+              </a>
+              <a href="gallery.html" class="btn-outline-gold">
+                <i class="fas fa-images"></i> View Gallery
+              </a>
+            </div>
+          </div>
+          <div class="hero-slide-label">
+            <span class="slide-category">Newborn</span>
+            <div class="slide-name">Baby Photography</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4: Fashion -->
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image: url('https://photographyreference.com/wp-content/uploads/2022/11/high-fashion-photography-red-dress.jpg')">
+          <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-gem me-2"></i>Premium Fashion Studio</span>
+            <h1 class="hero-title">Style Meets <span class="gold-accent"></span></h1>
+            <p class="hero-subtitle">High-fashion editorial shoots, portfolio photography, and brand campaigns with world-class execution</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+                <i class="fas fa-calendar-check"></i> Book Appointment
+              </a>
+              <a href="gallery.html" class="btn-outline-gold">
+                <i class="fas fa-images"></i> View Gallery
+              </a>
+            </div>
+          </div>
+          <div class="hero-slide-label">
+            <span class="slide-category">Editorial</span>
+            <div class="slide-name">Fashion Photography</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5: Event -->
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&q=85')">
+          <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-crown me-2"></i>25+ Industry Awards</span>
+            <h1 class="hero-title">Every Event, <span class="gold-accent">Every Memory</span></h1>
+            <p class="hero-subtitle">Corporate events, social functions, and grand celebrations — beautifully photographed and cinematically captured</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+                <i class="fas fa-calendar-check"></i> Book Appointment
+              </a>
+              <a href="gallery.html" class="btn-outline-gold">
+                <i class="fas fa-images"></i> View Gallery
+              </a>
+            </div>
+          </div>
+          <div class="hero-slide-label">
+            <span class="slide-category">Corporate</span>
+            <div class="slide-name">Event Photography</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /carousel-inner -->
+
+    <!-- Custom Indicators -->
+    <div class="hero-indicators">
+      <div class="indicator active"></div>
+      <div class="indicator"></div>
+      <div class="indicator"></div>
+      <div class="indicator"></div>
+      <div class="indicator"></div>
+    </div>
+
+    <!-- Scroll Hint -->
+    <div class="hero-scroll-hint">
+      <i class="fas fa-chevron-down"></i>
+      <span>Scroll</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SERVICE HIGHLIGHTS
+════════════════════════════════════════════ -->
+<section class="services-highlights-section section-pad">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-subtitle" data-aos="fade-up">What We Offer</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Our <span>Specialities</span></h2>
+      <div class="divider-gold" data-aos="fade-up" data-aos-delay="150"></div>
+      <p class="section-desc" data-aos="fade-up" data-aos-delay="200">From intimate moments to grand celebrations — we bring artistry, passion, and technical excellence to every shoot</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="service-highlight-card h-100">
+          <div class="service-icon-wrap"><i class="fas fa-ring"></i></div>
+          <div class="service-highlight-name">Wedding Shoots</div>
+          <div class="service-highlight-desc">Complete wedding day coverage</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="60">
+        <div class="service-highlight-card h-100">
+          <div class="service-icon-wrap"><i class="fas fa-heart"></i></div>
+          <div class="service-highlight-name">Pre-Wedding</div>
+          <div class="service-highlight-desc">Romantic couple photoshoots</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="120">
+        <div class="service-highlight-card h-100">
+          <div class="service-icon-wrap"><i class="fas fa-baby-carriage"></i></div>
+          <div class="service-highlight-name">Maternity Shoots</div>
+          <div class="service-highlight-desc">Glowing motherhood portraits</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="180">
+        <div class="service-highlight-card h-100">
+          <div class="service-icon-wrap"><i class="fas fa-baby"></i></div>
+          <div class="service-highlight-name">Baby Shoots</div>
+          <div class="service-highlight-desc">Newborn & milestone photography</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="240">
+        <div class="service-highlight-card h-100">
+          <div class="service-icon-wrap"><i class="fas fa-tshirt"></i></div>
+          <div class="service-highlight-name">Fashion Shoots</div>
+          <div class="service-highlight-desc">Editorial & portfolio work</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-highlight-card h-100">
+          <div class="service-icon-wrap"><i class="fas fa-box"></i></div>
+          <div class="service-highlight-name">Product Photography</div>
+          <div class="service-highlight-desc">Brand & e-commerce imagery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     WHY CHOOSE US
+════════════════════════════════════════════ -->
+<section class="why-us-section section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <span class="section-subtitle">Our Promise</span>
+        <h2 class="section-title">Why Thousands <span>Choose Us</span></h2>
+        <div class="divider-gold-left"></div>
+        <p style="font-size:0.9rem; color:var(--gray-light); line-height:1.9; margin-bottom:32px;">
+          Royal Studio has been crafting extraordinary visual stories for over 15 years. Our team of passionate artists combines technical mastery with creative vision to deliver photography and videography that exceeds expectations.
+        </p>
+        <a href="about.html" class="btn-gold">
+          <i class="fas fa-arrow-right"></i> Discover Our Story
+        </a>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-users-cog"></i></div>
+              <div>
+                <div class="why-title">Experienced Team</div>
+                <div class="why-desc">15+ years of award-winning expertise with a team of 20+ dedicated professionals</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-camera-retro"></i></div>
+              <div>
+                <div class="why-title">Premium Cameras</div>
+                <div class="why-desc">Sony & Canon flagship cameras with professional prime lenses and cinema rigs</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-magic"></i></div>
+              <div>
+                <div class="why-title">Creative Editing</div>
+                <div class="why-desc">Hollywood-grade color grading and retouching that brings your photos to life</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+              <div>
+                <div class="why-title">Fast Delivery</div>
+                <div class="why-desc">Edited photos delivered within 7 business days with private online gallery access</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-tags"></i></div>
+              <div>
+                <div class="why-title">Affordable Packages</div>
+                <div class="why-desc">Transparent pricing with customizable packages for every budget and occasion</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+              <div>
+                <div class="why-title">100% Satisfaction</div>
+                <div class="why-desc">We guarantee your complete satisfaction or we reshoot at no extra cost</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     STATS COUNTER
+════════════════════════════════════════════ -->
+<section class="stats-section">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-md-3 col-6">
+        <div class="stat-item">
+          <span class="stat-number" data-count="10000" data-suffix="+">0</span>
+          <span class="stat-label">Happy Clients</span>
+          <div class="stat-divider"></div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stat-item">
+          <span class="stat-number" data-count="15" data-suffix="+">0</span>
+          <span class="stat-label">Years Experience</span>
+          <div class="stat-divider"></div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stat-item">
+          <span class="stat-number" data-count="25" data-suffix="+">0</span>
+          <span class="stat-label">Awards Won</span>
+          <div class="stat-divider"></div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stat-item">
+          <span class="stat-number" data-count="50000" data-suffix="+">0</span>
+          <span class="stat-label">Photos Delivered</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════════ -->
+<section class="testimonials-section section-pad">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-subtitle" data-aos="fade-up">Client Love</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">What Our <span>Clients Say</span></h2>
+      <div class="divider-gold" data-aos="fade-up" data-aos-delay="150"></div>
+    </div>
+
+    <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500" data-aos="fade-up" data-aos-delay="200">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Royal Studio captured our wedding day beyond our dreams. Every candid moment, every tear of joy — preserved forever. Absolutely magical work!"</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80" alt="Priya Sharma" class="author-avatar" />
+                  <div>
+                    <div class="author-name">Priya Sharma</div>
+                    <div class="author-role">Wedding Client, Mumbai</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Our pre-wedding shoot in Goa was an unforgettable experience. The team made us feel so comfortable and the photos are absolutely stunning gallery-worthy!"</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Rahul & Meena" class="author-avatar" />
+                  <div>
+                    <div class="author-name">Rahul & Meena Kapoor</div>
+                    <div class="author-role">Pre-Wedding Shoot, Goa</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The baby shoot was handled with such care and patience. Our little one's photos are the most treasured things we own. Truly professional and heartwarming service."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sneha Patel" class="author-avatar" />
+                  <div>
+                    <div class="author-name">Sneha Patel</div>
+                    <div class="author-role">Baby Photography, Pune</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"As a fashion model, I've worked with many studios. Royal Studio stands apart — their lighting, composition, and post-processing is truly world-class. Highly recommended!"</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Ananya Roy" class="author-avatar" />
+                  <div>
+                    <div class="author-name">Ananya Roy</div>
+                    <div class="author-role">Fashion Model, Delhi</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Hired Royal Studio for our corporate event — 500 attendees, multiple stages. They managed everything seamlessly. Delivery was on time and the quality exceeded expectations."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Vivek Mehta" class="author-avatar" />
+                  <div>
+                    <div class="author-name">Vivek Mehta</div>
+                    <div class="author-role">Corporate Event, Bangalore</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="testimonial-text">"My maternity shoot was a beautiful, empowering experience. The team was respectful, patient, and incredibly creative. I cherish every single photo from that day."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1548142813-c348350df52b?w=100&q=80" alt="Kavitha Reddy" class="author-avatar" />
+                  <div>
+                    <div class="author-name">Kavitha Reddy</div>
+                    <div class="author-role">Maternity Shoot, Hyderabad</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /carousel-inner -->
+
+      <!-- Controls -->
+      <div class="d-flex justify-content-center gap-3 mt-4">
+        <button class="btn-outline-gold py-2 px-4 border-0" data-bs-target="#testimonialsCarousel" data-bs-slide="prev" style="background:rgba(255,255,255,0.05); border:1px solid rgba(212,175,55,0.3) !important; color:var(--gold); cursor:pointer; border-radius:4px;">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="btn-outline-gold py-2 px-4 border-0" data-bs-target="#testimonialsCarousel" data-bs-slide="next" style="background:rgba(255,255,255,0.05); border:1px solid rgba(212,175,55,0.3) !important; color:var(--gold); cursor:pointer; border-radius:4px;">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     INSTAGRAM-STYLE GALLERY PREVIEW
+════════════════════════════════════════════ -->
+<section class="insta-preview-section section-pad-sm">
+  <div class="container-fluid px-3">
+    <div class="text-center mb-4">
+      <span class="section-subtitle" data-aos="fade-up">Our Work</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Gallery <span>Highlights</span></h2>
+      <div class="divider-gold" data-aos="fade-up" data-aos-delay="150"></div>
+    </div>
+    <div class="insta-grid" data-aos="fade-up" data-aos-delay="200">
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Wedding Photography" loading="lazy" />
+        <div class="insta-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5aGGiJKEbS2sThmY3pBqIxN0hnz8LPw4pJoUQAuzbJw&s=10" alt="Couple Shoot" loading="lazy" />
+        <div class="insta-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://i.pinimg.com/736x/f8/e5/a8/f8e5a8c98b85521cc1854ca093d59df6.jpg" alt="Fashion" loading="lazy" />
+        <div class="insta-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9lDuiwxMsoR0oTF4D1yGt_HW897KuA17xzJBs3Q7yaSS0BqoUTqpbAJQ&s=10" alt="Wedding Ceremony" loading="lazy" />
+        <div class="insta-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwhvbsqXmuMFx95-cPhZyCGqnPL29-ftYcsei6zqxVN_KbWdZrr50fUbJv&s=10" alt="Baby Photography" loading="lazy" />
+        <div class="insta-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://i.pinimg.com/736x/3b/3a/97/3b3a979399be3afc9bccebcb23f94b62.jpg" alt="Fashion Model" loading="lazy" />
+        <div class="insta-overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+    </div>
+    <div class="text-center mt-5" data-aos="fade-up">
+      <a href="gallery.html" class="btn-gold">
+        <i class="fas fa-images"></i> View Full Gallery
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CTA STRIP
+════════════════════════════════════════════ -->
+<section class="section-pad-sm" style="background: linear-gradient(135deg, var(--deep-maroon) 0%, #5c0016 100%);">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8" data-aos="fade-right">
+        <span style="font-size:0.7rem; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,0.7);">Start Your Journey</span>
+        <h2 class="section-title mt-2" style="font-size:clamp(1.6rem,3vw,2.4rem);">Ready to Create <span>Timeless Memories?</span></h2>
+        <p style="font-size:0.88rem; color:rgba(255,255,255,0.7);">Book your session today and let us turn your most precious moments into art you'll treasure forever.</p>
+      </div>
+      <div class="col-lg-4 text-lg-end" data-aos="fade-left">
+        <a href="#" class="btn-gold me-3" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+          <i class="fas fa-calendar-alt"></i> Book Now
+        </a>
+        <a href="contact.html" class="btn-outline-gold" style="border-color:rgba(255,255,255,0.5); color:rgba(255,255,255,0.9);">
+          <i class="fas fa-phone"></i> Call Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+   
+
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Brand -->
+      <div class="col-lg-4 col-md-6">
+        <div class="d-flex align-items-center gap-3 mb-3">
+          <div class="brand-logo-icon">
+            <i class="fas fa-camera"></i>
+          </div>
+          <div>
+            <div class="footer-brand-text">Royal Studio</div>
+            <div style="font-size:0.6rem; letter-spacing:4px; color:var(--gold); text-transform:uppercase;">Photography & Cinematics</div>
+          </div>
+        </div>
+        <p class="footer-desc">India's premier photography studio crafting extraordinary visual stories since 2009. Where moments become masterpieces and memories last forever.</p>
+        <div class="footer-social">
+
+    <a href="https://www.instagram.com/yourusername" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/yourpage" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@yourchannel" target="_blank">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+    <a href="https://wa.me/919876543210" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://in.pinterest.com/" target="_blank">
+        <i class="fab fa-pinterest-p"></i>
+    </a>
+
+</div>
+</div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-heading">Our Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Wedding Photography</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Pre-Wedding Shoot</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Baby Photography</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Fashion Shoots</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Drone Photography</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Cinematic Videos</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-heading">Get In Touch</div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="footer-contact-text">
+            <span class="footer-contact-label">Studio Address</span>
+            42, Royal Chambers, Linking Road, Bandra West, Mumbai — 400050
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="footer-contact-text">
+            <span class="footer-contact-label">Phone</span>
+            +91 98200 12345 | +91 98200 67890
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="footer-contact-text">
+            <span class="footer-contact-label">Email</span>
+            hello@royalstudio.in
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="footer-bottom-text mb-0">© 2024 Royal Studio. All Rights Reserved. Crafted with <i class="fas fa-heart" style="color:var(--deep-maroon)"></i> in Mumbai.</p>
+        </div>
+        <div class="col-md-6">
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     APPOINTMENT MODAL
+════════════════════════════════════════════ -->
+<div class="modal fade appointment-modal" id="appointmentModal" tabindex="-1" aria-label="Book Appointment">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header d-flex align-items-center justify-content-between">
+        <div>
+          <div style="font-size:0.65rem; letter-spacing:3px; color:rgba(255,255,255,0.6); text-transform:uppercase; margin-bottom:4px;">Royal Studio</div>
+          <h5 class="modal-title"><i class="fas fa-calendar-check me-2" style="color:var(--gold)"></i>Book Your Session</h5>
+        </div>
+        <button type="button" class="modal-close-btn" data-bs-dismiss="modal"><i class="fas fa-times"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Success Message -->
+        <div class="success-message" id="apptSuccess">
+          <div class="success-icon"><i class="fas fa-check"></i></div>
+          <h4 style="font-family:var(--font-heading); color:var(--white); margin-bottom:10px;">Booking Confirmed!</h4>
+          <p style="color:var(--gray-light); font-size:0.9rem;">Thank you for choosing Royal Studio. Our team will contact you within 24 hours to confirm your session details.</p>
+          <div style="margin-top:20px; padding:16px; background:rgba(212,175,55,0.08); border:1px solid rgba(212,175,55,0.2); border-radius:12px;">
+            <p style="font-size:0.8rem; color:var(--gold); margin:0;">📞 For urgent queries, call us at <strong>+91 98200 12345</strong></p>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div id="apptFormBody">
+          <p style="font-size:0.82rem; color:var(--gray-light); margin-bottom:28px;">Fill in the details below and our team will reach out to confirm your booking within 24 hours.</p>
+          <form id="appointmentForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-group-royal">
+                  <label class="form-label-royal" for="apptName">Full Name *</label>
+                  <input type="text" id="apptName" class="form-control-royal" placeholder="e.g. Priya Sharma" required />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group-royal">
+                  <label class="form-label-royal" for="apptPhone">Mobile Number *</label>
+                  <input type="tel" id="apptPhone" class="form-control-royal" placeholder="+91 98XXX XXXXX" required />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group-royal">
+                  <label class="form-label-royal" for="apptEmail">Email Address *</label>
+                  <input type="email" id="apptEmail" class="form-control-royal" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group-royal">
+                  <label class="form-label-royal" for="apptDate">Event Date *</label>
+                  <input type="date" id="apptDate" class="form-control-royal" required />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-royal">
+                  <label class="form-label-royal" for="apptType">Event Type *</label>
+                  <select id="apptType" class="form-control-royal" required>
+                    <option value="" disabled selected>Select Event Type</option>
+                    <option>Wedding Photography</option>
+                    <option>Pre-Wedding Shoot</option>
+                    <option>Maternity Photography</option>
+                    <option>Baby / Newborn Photography</option>
+                    <option>Engagement Ceremony</option>
+                    <option>Fashion / Portfolio Shoot</option>
+                    <option>Corporate Event</option>
+                    <option>Product Photography</option>
+                    <option>Drone Photography</option>
+                    <option>Cinematic Videography</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-royal">
+                  <label class="form-label-royal" for="apptMessage">Additional Notes</label>
+                  <textarea id="apptMessage" class="form-control-royal" rows="3" placeholder="Tell us about your vision, venue, or any special requirements..."></textarea>
+                </div>
+              </div>
+              <div class="col-12 mt-2">
+                <button type="submit" class="btn-gold w-100 justify-content-center" style="clip-path:none; border-radius:10px; padding:16px;">
+                  <i class="fas fa-paper-plane"></i> Confirm Booking
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     FLOATING BUTTONS
+════════════════════════════════════════════ -->
+<a href="https://wa.me/919820012345" class="whatsapp-float" aria-label="WhatsApp" target="_blank" rel="noopener">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<!-- Custom JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
